@@ -18,3 +18,8 @@ Organización de los racks:
 * 5. Sala de Redes:
  > Dispositivos finales: Printer 2 y Printer 3, conectados mediante cableado estructurado (cables amarillos para identificar las impresoras).
 
+Esquema de direccionamiento:
+> - Conexión de los cables según las interfaces indicadas en las tablas de direccionamiento
+> - Utilización de los Patch Panels de Interconexión para conectar diferentes redes y dispositivos finales.
+
+

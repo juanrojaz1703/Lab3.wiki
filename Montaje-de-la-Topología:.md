@@ -1,4 +1,4 @@
-Organización de los racks:
+1. Organización de los racks:
 - Rack 1 (Intranet BOG):
  > Dispositivos agregados:
  > > Router R1_BOG con módulo WIC-2T para puertos seriales (Serial 0/0/0 y Serial 0/0/1).
@@ -18,8 +18,8 @@ Organización de los racks:
 - Sala de Redes:
  > Dispositivos finales: Printer 2 y Printer 3, conectados mediante cableado estructurado (cables amarillos para identificar las impresoras).
 
-Esquema de direccionamiento:
-> - Conexión de los cables según las interfaces indicadas en las tablas de direccionamiento
-> - Utilización de los Patch Panels de Interconexión para conectar diferentes redes y dispositivos finales.
+2. Esquema de direccionamiento:
+- Conexión de los cables según las interfaces indicadas en las tablas de direccionamiento
+- Utilización de los Patch Panels de Interconexión para conectar diferentes redes y dispositivos finales.
 
 

@@ -24,7 +24,7 @@
 ![image](https://github.com/user-attachments/assets/934fda3f-f5bc-4c8b-902b-0c01e5265379)
 > Tablas de direccionamiento:
 ![image](https://github.com/user-attachments/assets/5ce54dd8-f101-4a53-a4a9-20fd5394909a)
-![image](https://github.com/user-attachments/assets/7c7cbe0d-237b-48e4-ada9-c3a5ce9f30a2)
+![image](https://github.com/user-attachments/assets/7cba3c97-fb29-4ec6-b838-d3242f3f50e9)
 ![image](https://github.com/user-attachments/assets/18f95902-ef87-4fbf-a0eb-80e5614b2ed0)
 ![image](https://github.com/user-attachments/assets/0937e5bc-26ea-4241-b693-881bb91eae69)
 

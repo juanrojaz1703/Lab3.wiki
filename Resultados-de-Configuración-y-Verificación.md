@@ -21,8 +21,11 @@
 
 3. Tablas de Subneteo y Direccionamiento:
 > Tabla de subneteo
+
 ![image](https://github.com/user-attachments/assets/934fda3f-f5bc-4c8b-902b-0c01e5265379)
+
 > Tablas de direccionamiento:
+
 ![image](https://github.com/user-attachments/assets/5ce54dd8-f101-4a53-a4a9-20fd5394909a)
 ![image](https://github.com/user-attachments/assets/7cba3c97-fb29-4ec6-b838-d3242f3f50e9)
 ![image](https://github.com/user-attachments/assets/18f95902-ef87-4fbf-a0eb-80e5614b2ed0)

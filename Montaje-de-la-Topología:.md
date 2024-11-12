@@ -20,5 +20,17 @@
 # Esquema de direccionamiento:
 - Conexión de los cables según las interfaces indicadas en las tablas de direccionamiento
 - Utilización de los Patch Panels de Interconexión para conectar diferentes redes y dispositivos finales.
+# Configuración de los switches:
+- Los puertos se asignan de acuerdo a las VLANs
+ > SW1_Intranet: Solo puertos para VLAN 99 (dispositivos intermedios). 
+ > SW2_Intranet: Asignación de puertos:
+ > > Fa0/1-5: VLAN 99
+ > > Fa0/6-12: VLAN 10
+ > > Fa0/13-19: VLAN 20
+ > > Fa0/20-24: VLAN 30
+ > Multilayer Switch0 y otros switches siguen una configuración similar para escalabilidad y enrutamiento
+# Selección de routers DCE/DTE: 
+- Los routers se conectan sin los Patch Panels de Interconexión, ya que solo soportan cables UTP.
+- La jerarquía del ISP define la selección del router DCE (el más cercano a la red principal del ISP). Ejemplo: En la conexión ISP_BOG y R1_BOG, ISP_BOG es el router DCE.
 
 

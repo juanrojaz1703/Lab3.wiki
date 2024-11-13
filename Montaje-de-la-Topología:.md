@@ -32,5 +32,8 @@
 # Selección de routers DCE/DTE: 
 - Los routers se conectan sin los Patch Panels de Interconexión, ya que solo soportan cables UTP.
 - La jerarquía del ISP define la selección del router DCE (el más cercano a la red principal del ISP). Ejemplo: En la conexión ISP_BOG y R1_BOG, ISP_BOG es el router DCE.
+# Topologia:
+![image](https://github.com/user-attachments/assets/aa6430f6-a0b9-4167-aa09-9a4621ed95c6)
+
 
 

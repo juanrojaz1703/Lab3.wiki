@@ -52,3 +52,16 @@
 > > De manera estática, para llenar fácilmente las tablas de enrutamiento. 
 > ISP_ESP link: 
 > > De manera estática, para llenar fácilmente las tablas de enrutamiento.
+
+7. ¿Qué servicio de red se debe configurar? 
+> Se deben configurar Access Lists, permitiendo o no que ciertas direcciones IP puedan acceder a través de ciertos puertos. Por ejemplo, se configura una Access-list para la VLAN 10 en intranet BOG, en donde se permita el acceso por el puerto 80, y deniegue el acceso por el puerto 443. 
+
+ 
+
+8. ¿Dónde se configuran las ACLs? 
+> Las ACLs se configuran en las subinterfaces de las VLANs. Esto ya que en estas subinterfaces se asegura que el tráfico corresponde siempre a una misma subred (si no, el router por si mismo deniega el acceso). Así, si el tráfico no es permitido, no va a ni siquiera salir de la red Intranet BOG o intranet MAD. 
+
+9. ¿Qué servicio debe configurar para denegar el uso de SNMP a las demás VLANs? 
+> Se tuvo que configurar SNMP en los routers R1_BOG y R2_MAD. En estos, se coloca una contraseña, la cual es snmp_access, y la opción de leer y escribir (set y get). Sin embargo, para denegar el uso de SNMP a través de VLANs que no sean la Interna (20) se configuraron las Access lists con un comando para denegar todo acceso por el puerto 161, correspondiente a SNMP. 
+
+ 

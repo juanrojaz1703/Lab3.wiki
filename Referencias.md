@@ -1,0 +1,3 @@
+- Cisco Systems. (2023). OSPF Configuration Guide. 
+- White, J. (2022). Networking Essentials: Understanding Tunneling Protocols. Pearson Education..+- 
+- RFC 1701: Generic Routing Encapsulation (GRE).

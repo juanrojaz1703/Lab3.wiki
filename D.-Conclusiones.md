@@ -1,1 +1,5 @@
-.
+Durante este laboratorio, se logró configurar una red que utiliza tanto IPv4 como IPv6, aplicando métodos como Dual Stack y Tunneling para permitir que ambos protocolos funcionen juntos. La creación de túneles GRE facilitó la comunicación segura entre las sedes de Bogotá y Madrid, y el uso del protocolo OSPF permitió que los routers compartieran rutas de manera efectiva.
+
+También se configuraron servicios esenciales como DNS y HTTP, garantizando que los dispositivos pudieran comunicarse correctamente a través de la red. La prueba de conectividad mostró que todas las PCs y servidores podían acceder a los servicios y que el tráfico de datos fluía sin problemas.
+
+En resumen, el laboratorio demostró que se pueden integrar distintos protocolos de red y configurar servicios de forma exitosa, cumpliendo con los objetivos planteados y mejorando la comprensión de las técnicas de coexistencia de IPv4 e IPv6.
